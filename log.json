@@ -1,8 +1,56 @@
 {
-  "updated": "2026-12-19 03:39:49",
-  "count": 110,
-  "latest": "23.0.31",
+  "updated": "2026-12-19 07:01:23",
+  "count": 111,
+  "latest": "23.0.32",
   "versions": [
+    {
+      "v": "23.0.32",
+      "date": "2026-12-19",
+      "time": "07:01:23",
+      "status": "正式版",
+      "chk": 481,
+      "title": "补齐 I.O.I 成员的跨团经历",
+      "daily_snapshot": {
+        "date": "2026-12-18",
+        "version": "26.12.18(1)"
+      },
+      "artist_library_version": "7.2.2",
+      "items": [
+        "核对七位艺人的 I.O.I 与其他团体经历，沿用同一个艺人档案。2016 年出道与 2026 年九人回归分别标注，不把姜美娜写进回归阵容。"
+      ],
+      "localizations": {
+        "en": {
+          "title": "I.O.I cross-group histories",
+          "items": [
+            "Seven artists’ I.O.I and other group histories are linked to their existing profiles. The 2016 debut and the nine-member 2026 reunion are distinguished; Kang Mina is not listed for the reunion."
+          ]
+        },
+        "ko": {
+          "title": "아이오아이 멤버의 그룹 활동 이력 보완",
+          "items": [
+            "7명의 아이오아이 및 다른 그룹 활동 이력을 기존 아티스트 페이지에 연결했습니다. 2016년 데뷔와 2026년 9인 재결합을 구분했으며 강미나는 재결합 명단에 넣지 않았습니다."
+          ]
+        },
+        "zh-TW": {
+          "title": "補齊 I.O.I 成員的跨團經歷",
+          "items": [
+            "七位藝人的 I.O.I 與其他團體經歷整合至原有藝人頁。分開註明 2016 年出道及 2026 年九人回歸，姜美娜不列入回歸陣容。"
+          ]
+        },
+        "zh-HK": {
+          "title": "補充 I.O.I 成員的跨組合經歷",
+          "items": [
+            "七位藝人的 I.O.I 及其他組合經歷歸入原有藝人頁。2016 年出道和 2026 年九人重組分開標示，姜美娜不列入重組名單。"
+          ]
+        },
+        "zh-MO": {
+          "title": "補充 I.O.I 成員的跨團體經歷",
+          "items": [
+            "七位藝人的 I.O.I 及其他團體經歷歸入原有藝人頁。2016 年出道與 2026 年九人回歸分開標示，姜美娜不列入回歸名單。"
+          ]
+        }
+      }
+    },
     {
       "v": "23.0.31",
       "date": "2026-12-19",
