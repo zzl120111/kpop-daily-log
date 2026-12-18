@@ -1,8 +1,62 @@
 {
-  "updated": "2026-12-19 03:20:00",
-  "count": 108,
-  "latest": "23.0.29",
+  "updated": "2026-12-19 03:28:53",
+  "count": 109,
+  "latest": "23.0.30",
   "versions": [
+    {
+      "v": "23.0.30",
+      "date": "2026-12-19",
+      "time": "03:28:53",
+      "status": "正式版",
+      "chk": 479,
+      "title": "多语言别名检索与 AI 辅助译文",
+      "daily_snapshot": {
+        "date": "2026-12-18",
+        "version": "26.12.18(1)"
+      },
+      "artist_library_version": "7.2.2",
+      "items": [
+        "站内搜索支持跨语言已核实别名、韩文初声、轻微错拼，以及按艺人、成员、歌曲、新闻、日程或厂牌查找。精确命中优先，模糊建议不自动跳转。",
+        "补译重复出现的艺人资料说明，加入以 SOURCE MUSIC 官方档案为依据的 LE SSERAFIM 六语简介。译文、事实来源和搜索别名分开保存，不把粉丝昵称冒充官方艺名。"
+      ],
+      "localizations": {
+        "en": {
+          "title": "Cross-language aliases and AI-assisted translations",
+          "items": [
+            "Search verified aliases across languages, Korean initials, minor typos, and content categories. Exact results lead; suggestions never redirect without selection.",
+            "Added source-checked artist copy and a six-language LE SSERAFIM profile summary. Fan nicknames remain distinct from official names."
+          ]
+        },
+        "ko": {
+          "title": "다국어 별칭 검색과 AI 번역 보완",
+          "items": [
+            "검증된 다국어 이름, 한글 초성, 철자 오류 및 콘텐츠별 검색을 지원합니다. 유사 결과는 자동으로 열지 않습니다.",
+            "출처를 확인한 아티스트 문구와 LE SSERAFIM의 6개 언어 소개를 추가했습니다. 팬 별칭은 공식 이름과 구분합니다."
+          ]
+        },
+        "zh-TW": {
+          "title": "跨語別名搜尋與 AI 輔助翻譯",
+          "items": [
+            "支援查證別名、韓文初聲、輕微錯字與分類搜尋；近似結果不會自動開啟。",
+            "補譯藝人資料常見說明，並依官方資料撰寫 LE SSERAFIM 六語簡介。"
+          ]
+        },
+        "zh-HK": {
+          "title": "跨語別名搜尋及 AI 輔助譯文",
+          "items": [
+            "可按已核實別名、韓文初聲、串錯字及類別搜尋；近似建議不會自動開啟。",
+            "補回藝人常用說明的譯文，以及按官方資料整理的 LE SSERAFIM 六語簡介。"
+          ]
+        },
+        "zh-MO": {
+          "title": "多語別名搜尋與 AI 輔助譯文",
+          "items": [
+            "支援已核實別名、韓文初聲、輕微拼寫錯誤及分類查找，近似結果不會自動跳轉。",
+            "增補藝人資料說明譯文，並依據官方資料撰寫 LE SSERAFIM 六語簡介。"
+          ]
+        }
+      }
+    },
     {
       "v": "23.0.29",
       "date": "2026-12-19",
