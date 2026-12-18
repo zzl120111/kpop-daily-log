@@ -1,0 +1,15 @@
+name: Audit log schema validation
+on:
+  pull_request:
+    paths: ["schemas/**", ".github/workflows/schema-validation.yml"]
+  push:
+    branches: [rebuild/2026-12-18]
+    paths: ["schemas/**", ".github/workflows/schema-validation.yml"]
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -m json.tool schemas/event.schema.json >/dev/null
