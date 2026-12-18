@@ -1,11 +1,8 @@
-# K-PULSE 更新日志历史库
+# K-POP DAILY · Audit Log
 
-看板「更新日志」弹层的完整历史，独立于日报仓库与数据仓库存放，避免占用主库容量。
+This repository stores structured operational history separately from data snapshots and the website.
 
-- `CHANGELOG.md`：完整版本记录（73 个版本块，最新 11.2.0）
-- `archive/CHANGELOG-full.md`：同上的归档副本
-- `archive/CHANGELOG-raw-2026-12-11.md`：规范化之前的原始文本，逐字留存，不做删改
-- `log.json`：结构化版本清单（含条目正文），页面「加载更早版本」直接调用
-- `index.json`：版本索引（只含标题与状态，体积更小）
-
-目录站：https://zzl120111.github.io/kpop-daily-board/ · 数据仓库：`kpop-daily-data`
+- `CHANGELOG.md` and `log.json`: human-facing product release history.
+- `schemas/event.schema.json`: machine-readable collection, validation, migration, deployment, rollback, correction and security event contract.
+- `events/*.jsonl`: operational event stream, separate from product changelog. `events/rebuild-2026-12-18.jsonl` records the six-repository first rebuild phase.
+- Every success claim must reference a real commit or workflow run. Failed and partial jobs remain visible; do not rewrite them as successful.
