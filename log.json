@@ -1,8 +1,46 @@
 {
-  "updated": "2026-12-19 01:55:54",
-  "count": 99,
-  "latest": "23.0.20",
+  "updated": "2026-12-19 01:58:05",
+  "count": 100,
+  "latest": "23.0.21",
   "versions": [
+    {
+      "v": "23.0.21",
+      "date": "2026-12-19",
+      "time": "01:58:05",
+      "status": "正式版",
+      "chk": 470,
+      "title": "百科增强与艺人页共用核实时间线",
+      "daily_snapshot": {
+        "date": "2026-12-18",
+        "version": "26.12.18(1)"
+      },
+      "artist_library_version": "7.2.1",
+      "items": [
+        "首页和艺人详情用同一份有出处的事件记录：Jung Kook 的《Seven》为个人单曲，不是团体出道。",
+        "DAY6 出道名单、NMIXX 出道作品与 A2O LITE 合作单曲均附来源；合作发行不计作团体出道。",
+        "未逐条核实的旧同名资料不自动合并，旧时间线不冒充已证实事件。"
+      ],
+      "localizations": {
+        "zh-TW": {
+          "title": "百科與藝人頁共用已查核時間軸",
+          "items": [
+            "更正個人單曲被誤標為團體出道的問題，時間軸逐筆顯示來源。"
+          ]
+        },
+        "en": {
+          "title": "Artist pages and the encyclopedia share verified timeline entries",
+          "items": [
+            "Verified solo releases, group debuts and collaborations now use the same sourced timeline."
+          ]
+        },
+        "ko": {
+          "title": "백과와 아티스트 페이지에 검증된 타임라인 연동",
+          "items": [
+            "솔로 발매, 그룹 데뷔, 협업 기록을 출처와 함께 구분했습니다."
+          ]
+        }
+      }
+    },
     {
       "v": "23.0.20",
       "date": "2026-12-19",
