@@ -1,8 +1,48 @@
 {
-  "updated": "2026-12-19 01:16:11",
-  "count": 90,
-  "latest": "23.0.11",
+  "updated": "2026-12-19 01:21:11",
+  "count": 91,
+  "latest": "23.0.12",
   "versions": [
+    {
+      "v": "23.0.12",
+      "date": "2026-12-19",
+      "time": "01:21:11",
+      "status": "正式版",
+      "chk": 461,
+      "title": "日刊按当前语种读取独立译稿",
+      "daily_snapshot": {
+        "date": "2026-12-18",
+        "version": "26.12.18(1)"
+      },
+      "artist_library_version": "7.2.1",
+      "items": [
+        "18 日新闻和榜期说明使用四份独立译稿，每种语言直接核对原始来源。切换时不会用简体译文再转译。",
+        "只拆分文案。榜单原始署名、艺名、歌名、名次、来源链接和日刊布局保持不动。"
+      ],
+      "localizations": {
+        "zh-TW": {
+          "title": "日刊依目前語言讀取獨立譯稿",
+          "items": [
+            "18 日新聞和榜單期間說明使用四份獨立譯稿，各語言直接對照原始來源。",
+            "榜單排名、原始署名和日刊版面不變。"
+          ]
+        },
+        "en": {
+          "title": "The edition loads copy written in the selected language",
+          "items": [
+            "The December 18 news and chart notes use four independently edited source-based language packs.",
+            "Ranks, source links, artist credits, and the original layout are unchanged."
+          ]
+        },
+        "ko": {
+          "title": "현재 언어의 독립 원고로 일보 표시",
+          "items": [
+            "12월 18일 뉴스와 차트 설명은 원출처를 직접 확인한 4개 언어 원고를 사용합니다.",
+            "순위·출처·크레딧·레이아웃은 그대로 유지했습니다."
+          ]
+        }
+      }
+    },
     {
       "v": "23.0.11",
       "date": "2026-12-19",
