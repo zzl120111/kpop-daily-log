@@ -13,3 +13,16 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python -m json.tool schemas/event.schema.json >/dev/null
+      - name: Validate operational event stream
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          required={"event_id","event_type","occurred_at","repository","status","schema_version"}
+          for path in Path("events").glob("*.jsonl"):
+              for line in path.read_text("utf-8").splitlines():
+                  if not line.strip(): continue
+                  event=json.loads(line)
+                  assert required <= event.keys(), f"{path}: missing required fields"
+          print("Operational event stream valid.")
+          PY
