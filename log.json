@@ -1,8 +1,48 @@
 {
-  "updated": "2026-12-19 01:41:40",
-  "count": 96,
-  "latest": "23.0.17",
+  "updated": "2026-12-19 01:47:19",
+  "count": 97,
+  "latest": "23.0.18",
   "versions": [
+    {
+      "v": "23.0.18",
+      "date": "2026-12-19",
+      "time": "01:47:19",
+      "status": "正式版",
+      "chk": 467,
+      "title": "成员资料并回艺人页",
+      "daily_snapshot": {
+        "date": "2026-12-18",
+        "version": "26.12.18(1)"
+      },
+      "artist_library_version": "7.2.1",
+      "items": [
+        "取消独立成员档案入口，艺人资料库、团体成员列表和月历统一打开艺人页中的成员详情。旧书签会转到同一位成员。",
+        "核实过的姓名、生日、队内担当和出处并回个人；阵容与团体发行留在团体，旧档案不覆盖有出处的事实。"
+      ],
+      "localizations": {
+        "zh-TW": {
+          "title": "成員資料併入藝人頁",
+          "items": [
+            "統一從藝人頁查看成員資料。舊連結會開啟同一位成員。",
+            "團體發行資料留在團體頁；已查核的個人資料與來源併入成員頁。"
+          ]
+        },
+        "en": {
+          "title": "Member information now lives in the artist area",
+          "items": [
+            "Member links and old bookmarks open the same artist-area member view.",
+            "Verified individual facts stay with the member, while group releases stay with the group."
+          ]
+        },
+        "ko": {
+          "title": "멤버 정보를 아티스트 영역으로 통합",
+          "items": [
+            "기존 링크를 열어도 같은 아티스트 영역의 멤버 정보로 이동합니다.",
+            "개인 자료는 멤버, 그룹 발매 자료는 그룹에 표시합니다."
+          ]
+        }
+      }
+    },
     {
       "v": "23.0.17",
       "date": "2026-12-19",
