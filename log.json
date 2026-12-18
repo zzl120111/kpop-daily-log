@@ -1,8 +1,48 @@
 {
-  "updated": "2026-12-19 01:47:19",
-  "count": 97,
-  "latest": "23.0.18",
+  "updated": "2026-12-19 01:48:53",
+  "count": 98,
+  "latest": "23.0.19",
   "versions": [
+    {
+      "v": "23.0.19",
+      "date": "2026-12-19",
+      "time": "01:48:53",
+      "status": "正式版",
+      "chk": 468,
+      "title": "恢复 17 → 18 日榜单快照进退",
+      "daily_snapshot": {
+        "date": "2026-12-18",
+        "version": "26.12.18(1)"
+      },
+      "artist_library_version": "7.2.1",
+      "items": [
+        "五个平台按相同来源与榜深比较 17、18 日档案；分榜显示新进、升降和持平，“跨日变化”可展开查看掉出曲目与前后名次。",
+        "共 8 首新进、8 首掉出、197 首上升、150 首下降；明确标注留存快照口径，不当作正式日榜涨跌。"
+      ],
+      "localizations": {
+        "zh-TW": {
+          "title": "恢復 17 至 18 日榜單快照進出比較",
+          "items": [
+            "五個平台呈現新增、退出和升跌。",
+            "比較的是留存快照，不是正式結算日榜。"
+          ]
+        },
+        "en": {
+          "title": "December 17–18 chart snapshot movements restored",
+          "items": [
+            "Five platforms now list entries, exits, and rank movements across matching snapshots.",
+            "This is not a comparison of final daily charts."
+          ]
+        },
+        "ko": {
+          "title": "17~18일 차트 스냅샷 변동 복원",
+          "items": [
+            "5개 플랫폼에서 동일 범위 보관본의 신규 진입, 이탈, 순위 변동을 확인할 수 있습니다.",
+            "공식 일간 마감 순위 비교는 아닙니다."
+          ]
+        }
+      }
+    },
     {
       "v": "23.0.18",
       "date": "2026-12-19",
