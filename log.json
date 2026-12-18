@@ -1,8 +1,52 @@
 {
-  "updated": "2026-12-19 01:21:11",
-  "count": 91,
-  "latest": "23.0.12",
+  "updated": "2026-12-19 01:29:14",
+  "count": 92,
+  "latest": "23.0.13",
   "versions": [
+    {
+      "v": "23.0.13",
+      "date": "2026-12-19",
+      "time": "01:29:14",
+      "status": "正式版",
+      "chk": 462,
+      "title": "修复日刊界面语言混排",
+      "daily_snapshot": {
+        "date": "2026-12-18",
+        "version": "26.12.18(1)"
+      },
+      "artist_library_version": "7.2.1",
+      "items": [
+        "18 日新闻由 7 条扩到 13 条，增补发行、演出及可追溯媒体报道，分列出处类型并独立提供四语文案。",
+        "图表、导航、搜索和设置使用四套独立界面文案；繁中不再把简体字符串转换成显示译文。",
+        "尚未翻译的历史审查说明保留原文入口，不改艺名、榜位、新闻或数据日期。"
+      ],
+      "localizations": {
+        "zh-TW": {
+          "title": "修正日刊介面混用語言",
+          "items": [
+            "18 日新聞增至 13 則，補上發行、演出和媒體報導，逐條標示來源。",
+            "圖表、導覽、搜尋和設定使用分開編寫的介面文案。",
+            "尚未翻譯的歷史查核說明保留原文入口。"
+          ]
+        },
+        "en": {
+          "title": "Reduced mixed-language text in the daily edition",
+          "items": [
+            "The December 18 edition now has 13 releases, events, and attributed news items, each with its source type.",
+            "Charts, navigation, search, and settings use independently written interface labels.",
+            "Untranslated archival review notes remain accessible as original text."
+          ]
+        },
+        "ko": {
+          "title": "일보의 화면 언어 혼용 수정",
+          "items": [
+            "12월 18일 발매·공연·언론 보도를 더해 소식을 13건으로 늘리고 출처 유형을 표시했습니다.",
+            "차트·탐색·검색·설정에 언어별 독립 문구를 적용했습니다.",
+            "번역되지 않은 이전 검토 기록은 원문으로 확인할 수 있습니다."
+          ]
+        }
+      }
+    },
     {
       "v": "23.0.12",
       "date": "2026-12-19",
