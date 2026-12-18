@@ -1,8 +1,62 @@
 {
-  "updated": "2026-12-19 03:10:07",
-  "count": 106,
-  "latest": "23.0.27",
+  "updated": "2026-12-19 03:14:38",
+  "count": 107,
+  "latest": "23.0.28",
   "versions": [
+    {
+      "v": "23.0.28",
+      "date": "2026-12-19",
+      "time": "03:14:38",
+      "status": "正式版",
+      "chk": 477,
+      "title": "修复日期目录语言和艺人详情混语",
+      "daily_snapshot": {
+        "date": "2026-12-18",
+        "version": "26.12.18(1)"
+      },
+      "artist_library_version": "7.2.2",
+      "items": [
+        "日期目录、预览和新窗口共用六种语言设置，切换语言不改变所选日期。",
+        "艺人页补齐年表、阵容和资料字段。月历生日卡的 Young K 和更新日志摘要按语言显示。独立资料库补齐导航、说明和筛选用语。"
+      ],
+      "localizations": {
+        "en": {
+          "title": "Fix archive language and mixed artist-page labels",
+          "items": [
+            "The archive, preview, and new tabs use the same locale and preserve the selected date.",
+            "Translated more artist, directory, calendar, and release-history labels."
+          ]
+        },
+        "ko": {
+          "title": "아카이브 언어 및 아티스트 페이지 혼용 수정",
+          "items": [
+            "아카이브·미리보기·새 탭에서 같은 언어와 선택한 날짜를 유지합니다.",
+            "아티스트·자료실·일정·업데이트 기록의 누락 번역을 보완했습니다."
+          ]
+        },
+        "zh-TW": {
+          "title": "修復日期目錄語言及藝人頁混用文字",
+          "items": [
+            "日期目錄、預覽與新視窗保留同一語言及所選日期。",
+            "補譯藝人頁、資料庫、行事曆和更新紀錄。"
+          ]
+        },
+        "zh-HK": {
+          "title": "修正日報存檔語言和藝人頁混用文字",
+          "items": [
+            "日報存檔、預覽和新分頁沿用所選語言及日期。",
+            "補回藝人頁、資料庫、日曆和更新紀錄的譯文。"
+          ]
+        },
+        "zh-MO": {
+          "title": "修正日報存檔語言及藝人頁混用文字",
+          "items": [
+            "存檔目錄、預覽和獨立視窗保留所選語言及日期。",
+            "補上藝人頁、資料庫、月曆與更新紀錄的譯文。"
+          ]
+        }
+      }
+    },
     {
       "v": "23.0.27",
       "date": "2026-12-19",
