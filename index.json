@@ -1,8 +1,56 @@
 {
-  "updated": "2026-12-19 19:50:40",
-  "count": 118,
-  "latest": "23.0.39",
+  "updated": "2026-12-19 19:51:59",
+  "count": 119,
+  "latest": "23.0.40",
   "versions": [
+    {
+      "v": "23.0.40",
+      "date": "2026-12-19",
+      "time": "19:51:59",
+      "status": "正式版",
+      "chk": 489,
+      "title": "柔化日刊面板配色",
+      "daily_snapshot": {
+        "date": "2026-12-18",
+        "version": "26.12.18(1)"
+      },
+      "artist_library_version": "7.2.17",
+      "items": [
+        "深色面板采用低饱和的蓝紫，浅色面板采用淡雾紫；降低分块边框和高光强度。文字、图表颜色及日刊版式保持不变。"
+      ],
+      "localizations": {
+        "en": {
+          "title": "Softer daily report panels",
+          "items": [
+            "Muted blue-violet panels in dark mode and pale lavender in light mode now blend with the background. Borders and highlights are subtler; text, chart colors and layout are unchanged."
+          ]
+        },
+        "ko": {
+          "title": "일보 패널 색감 개선",
+          "items": [
+            "어두운 화면에는 채도를 낮춘 청보라색, 밝은 화면에는 옅은 라벤더색을 적용했습니다. 테두리와 빛 반사를 부드럽게 조정했으며 글자, 차트 색상, 레이아웃은 그대로입니다."
+          ]
+        },
+        "zh-TW": {
+          "title": "柔化日報面板配色",
+          "items": [
+            "深色模式改用低彩度藍紫，淺色模式採淡薰衣草色，讓區塊更貼合背景。邊框與亮光更柔和，文字、圖表配色及版面不變。"
+          ]
+        },
+        "zh-HK": {
+          "title": "調柔日報面板配色",
+          "items": [
+            "深色介面採用低飽和度的藍紫色，淺色介面改用淡紫色，令分區更融入背景。邊框及高光更柔和，文字、圖表配色及版面維持不變。"
+          ]
+        },
+        "zh-MO": {
+          "title": "柔化日報面板配色",
+          "items": [
+            "深色介面採用低飽和度的藍紫色，淺色介面用上淡紫色。區塊邊框及高光更柔和，文字、圖表配色和版面維持原樣。"
+          ]
+        }
+      }
+    },
     {
       "v": "23.0.39",
       "date": "2026-12-19",
