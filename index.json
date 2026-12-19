@@ -1,8 +1,56 @@
 {
-  "updated": "2026-12-19 19:44:20",
-  "count": 117,
-  "latest": "23.0.38",
+  "updated": "2026-12-19 19:50:40",
+  "count": 118,
+  "latest": "23.0.39",
   "versions": [
+    {
+      "v": "23.0.39",
+      "date": "2026-12-19",
+      "time": "19:50:40",
+      "status": "正式版",
+      "chk": 488,
+      "title": "同步共享艺人和成员资料",
+      "daily_snapshot": {
+        "date": "2026-12-18",
+        "version": "26.12.18(1)"
+      },
+      "artist_library_version": "7.2.17",
+      "items": [
+        "正式站接入共享库 v7.2.17，成员资料由 88 条增加到 131 条。发行与曲目明细可在共享曲库查询；日报的日期、榜位和新闻不变。"
+      ],
+      "localizations": {
+        "en": {
+          "title": "Shared artist and member data updated",
+          "items": [
+            "The site now uses shared library v7.2.17, with 131 sourced member entries instead of 88. Release and track listings are available in the shared catalog. The issue date, ranks and news are unchanged."
+          ]
+        },
+        "ko": {
+          "title": "공용 아티스트 및 멤버 자료 업데이트",
+          "items": [
+            "공용 자료실 v7.2.17을 연결해 출처가 있는 멤버 정보가 88건에서 131건으로 늘었습니다. 발매 및 수록곡 목록은 공용 카탈로그에서 확인할 수 있으며 일보 날짜, 순위, 뉴스는 그대로입니다."
+          ]
+        },
+        "zh-TW": {
+          "title": "同步共用藝人與成員資料",
+          "items": [
+            "正式站已接入共用資料庫 v7.2.17，成員資料從 88 筆增加到 131 筆。發行版本與曲目可在共用曲庫查詢，日報刊期、榜單名次與新聞不變。"
+          ]
+        },
+        "zh-HK": {
+          "title": "同步共用藝人及成員資料",
+          "items": [
+            "正式網站已接駁共用資料庫 v7.2.17，成員資料由 88 項增至 131 項。發行版本及歌曲列表可在共用曲庫查看，日報日期、排名和新聞維持不變。"
+          ]
+        },
+        "zh-MO": {
+          "title": "同步共用藝人和成員資料",
+          "items": [
+            "正式站已接入共用資料庫 v7.2.17，成員資料由 88 條增至 131 條。發行及曲目資料可在共用曲庫查閱，日報日期、榜單名次和新聞不變。"
+          ]
+        }
+      }
+    },
     {
       "v": "23.0.38",
       "date": "2026-12-19",
