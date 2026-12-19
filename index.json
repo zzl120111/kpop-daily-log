@@ -1,8 +1,56 @@
 {
-  "updated": "2026-12-19 07:01:23",
-  "count": 111,
-  "latest": "23.0.32",
+  "updated": "2026-12-19 10:19:24",
+  "count": 112,
+  "latest": "23.0.33",
   "versions": [
+    {
+      "v": "23.0.33",
+      "date": "2026-12-19",
+      "time": "10:19:24",
+      "status": "正式版",
+      "chk": 482,
+      "title": "日报目录保留所选日期",
+      "daily_snapshot": {
+        "date": "2026-12-18",
+        "version": "26.12.18(1)"
+      },
+      "artist_library_version": "7.2.2",
+      "items": [
+        "点开未刊出的日期时显示状态，不再跳去别的一期。榜首统计期按平台匹配，调整榜单顺序也不串行。"
+      ],
+      "localizations": {
+        "zh-TW": {
+          "title": "日報目錄保留選取日期",
+          "items": [
+            "開啟尚未發布的日期時顯示狀態，不跳到別期。榜首統計期間按平台配對，調整順序也不會錯置。"
+          ]
+        },
+        "zh-HK": {
+          "title": "日報目錄保留所選日期",
+          "items": [
+            "開啟尚未刊登的日期時會顯示狀態，不會跳到另一期；榜首的統計時段跟隨各個平台。"
+          ]
+        },
+        "zh-MO": {
+          "title": "日報目錄保留所選日期",
+          "items": [
+            "開啟尚未刊出的日期時會顯示狀態，不會切換至其他期數；榜首統計期間按平台配對。"
+          ]
+        },
+        "en": {
+          "title": "The daily archive keeps your selected date",
+          "items": [
+            "An unavailable issue now shows its status rather than redirecting to another date. Chart periods stay with their platforms when the order changes."
+          ]
+        },
+        "ko": {
+          "title": "일보 목록에서 선택한 날짜 유지",
+          "items": [
+            "발행되지 않은 날짜를 열면 다른 호로 이동하지 않고 상태를 표시합니다. 차트 순서를 바꿔도 플랫폼별 집계 기간은 그대로 유지됩니다."
+          ]
+        }
+      }
+    },
     {
       "v": "23.0.32",
       "date": "2026-12-19",
