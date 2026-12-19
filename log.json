@@ -1,8 +1,56 @@
 {
-  "updated": "2026-12-19 11:29:57",
-  "count": 116,
-  "latest": "23.0.37",
+  "updated": "2026-12-19 19:44:20",
+  "count": 117,
+  "latest": "23.0.38",
   "versions": [
+    {
+      "v": "23.0.38",
+      "date": "2026-12-19",
+      "time": "19:44:20",
+      "status": "正式版",
+      "chk": 487,
+      "title": "新版面板柔光与背景动效",
+      "daily_snapshot": {
+        "date": "2026-12-18",
+        "version": "26.12.18(1)"
+      },
+      "artist_library_version": "7.2.2",
+      "items": [
+        "参考 React Bits 的 Spotlight Card 和 Aurora，面板随鼠标渐亮，背景缓慢流动。版式不变；省电模式和系统减少动态效果时停用新动画。"
+      ],
+      "localizations": {
+        "en": {
+          "title": "Softer panel highlights and background motion",
+          "items": [
+            "Inspired by React Bits Spotlight Card and Aurora, panels glow softly under the pointer and the background drifts gently. Layout is unchanged. The new animations turn off in Battery saver or with reduced motion."
+          ]
+        },
+        "ko": {
+          "title": "부드러운 패널 조명과 배경 효과",
+          "items": [
+            "React Bits의 Spotlight Card와 Aurora를 참고해 포인터를 따라 패널이 은은하게 밝아지고 배경이 천천히 움직입니다. 레이아웃은 그대로이며, 절전 모드나 동작 줄이기 설정에서는 새 애니메이션을 끕니다."
+          ]
+        },
+        "zh-TW": {
+          "title": "新版面板柔光與背景動畫",
+          "items": [
+            "參考 React Bits 的 Spotlight Card 和 Aurora，面板依游標位置柔和發亮，背景緩慢流動。版面維持原樣；開啟省電模式或減少動態效果時，會停用新動畫。"
+          ]
+        },
+        "zh-HK": {
+          "title": "新版面板柔光及背景動效",
+          "items": [
+            "參考 React Bits 的 Spotlight Card 及 Aurora，滑鼠移過面板時會泛起柔光，背景亦會緩緩流動。版面不變；開啟慳電模式或減少動態效果時會停用新動畫。"
+          ]
+        },
+        "zh-MO": {
+          "title": "新版面板柔光與背景動效",
+          "items": [
+            "參考 React Bits 的 Spotlight Card 和 Aurora，面板柔光隨滑鼠移動，背景慢慢流動。保留原有版面；使用省電模式或減少動態效果時會停用新動畫。"
+          ]
+        }
+      }
+    },
     {
       "v": "23.0.37",
       "date": "2026-12-19",
