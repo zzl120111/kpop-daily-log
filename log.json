@@ -1,8 +1,56 @@
 {
-  "updated": "2026-12-19 11:02:45",
-  "count": 113,
-  "latest": "23.0.34",
+  "updated": "2026-12-19 11:20:16",
+  "count": 114,
+  "latest": "23.0.35",
   "versions": [
+    {
+      "v": "23.0.35",
+      "date": "2026-12-19",
+      "time": "11:20:16",
+      "status": "正式版",
+      "chk": 484,
+      "title": "Circle 周榜专区默认折叠",
+      "daily_snapshot": {
+        "date": "2026-12-18",
+        "version": "26.12.18(1)"
+      },
+      "artist_library_version": "7.2.2",
+      "items": [
+        "点击标题可展开数字榜、全球榜和统计区间；榜位、数据和来源不变。"
+      ],
+      "localizations": {
+        "zh-TW": {
+          "title": "Circle 週榜區預設收合",
+          "items": [
+            "點選標題可展開數位榜、全球榜及統計期間；名次、資料與來源不變。"
+          ]
+        },
+        "zh-HK": {
+          "title": "Circle 週榜預設收起",
+          "items": [
+            "按標題可展開數碼榜、全球榜及統計時段；排名、數據及來源不變。"
+          ]
+        },
+        "zh-MO": {
+          "title": "Circle 週榜區預設收合",
+          "items": [
+            "點擊標題可展開數字榜、全球榜和統計期間；排名、數據與來源不變。"
+          ]
+        },
+        "en": {
+          "title": "Circle weekly charts are collapsed by default",
+          "items": [
+            "Select the heading to open the digital and global charts and their reporting period. Rankings, figures and sources are unchanged."
+          ]
+        },
+        "ko": {
+          "title": "써클 주간 차트를 기본으로 접어 둡니다",
+          "items": [
+            "제목을 누르면 디지털·글로벌 차트와 집계 기간이 펼쳐집니다. 순위, 수치, 출처는 변경하지 않았습니다."
+          ]
+        }
+      }
+    },
     {
       "v": "23.0.34",
       "date": "2026-12-19",
