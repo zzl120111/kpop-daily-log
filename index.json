@@ -1,8 +1,56 @@
 {
-  "updated": "2026-12-19 11:20:16",
-  "count": 114,
-  "latest": "23.0.35",
+  "updated": "2026-12-19 11:25:27",
+  "count": 115,
+  "latest": "23.0.36",
   "versions": [
+    {
+      "v": "23.0.36",
+      "date": "2026-12-19",
+      "time": "11:25:27",
+      "status": "正式版",
+      "chk": 485,
+      "title": "艺人页年龄与姓名跟随语言",
+      "daily_snapshot": {
+        "date": "2026-12-18",
+        "version": "26.12.18(1)"
+      },
+      "artist_library_version": "7.2.2",
+      "items": [
+        "修正年龄单位和成员卡的漏译。英文、韩文不显示中文名栏；繁中采用有来源的地区写法，缺资料则保留官方艺名。"
+      ],
+      "localizations": {
+        "en": {
+          "title": "Artist age and name display follows the selected language",
+          "items": [
+            "Fixed age units and member cards. English and Korean hide the Chinese-name column; Traditional Chinese uses sourced regional spellings and otherwise preserves official stage names."
+          ]
+        },
+        "ko": {
+          "title": "아티스트 나이와 이름을 선택한 언어에 맞춤",
+          "items": [
+            "나이 단위와 멤버 카드를 수정했습니다. 영어와 한국어에서는 중국어 이름 열을 숨기고 번체 중국어는 출처가 있는 지역 표기를 사용합니다. 그 외에는 공식 활동명을 유지합니다."
+          ]
+        },
+        "zh-TW": {
+          "title": "藝人頁年齡與姓名依語言顯示",
+          "items": [
+            "補上年齡單位與成員卡的漏譯。英文及韓文不顯示中文名欄；繁中採用有來源的地區寫法，缺少資料時保留官方藝名。"
+          ]
+        },
+        "zh-HK": {
+          "title": "藝人頁年齡與姓名配合所選語言",
+          "items": [
+            "修正年齡單位及成員卡的漏譯。英文及韓文隱藏中文名一欄；繁中採用有來源的地區寫法，未能核實時保留官方藝名。"
+          ]
+        },
+        "zh-MO": {
+          "title": "藝人頁年齡與姓名按語言顯示",
+          "items": [
+            "補譯年齡單位與成員卡。英文及韓文不顯示中文名欄；繁中採用有出處的地區寫法，無法核實時保留官方藝名。"
+          ]
+        }
+      }
+    },
     {
       "v": "23.0.35",
       "date": "2026-12-19",
